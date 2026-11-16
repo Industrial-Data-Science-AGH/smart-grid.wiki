@@ -1,7 +1,9 @@
 ## Where to begin
 
 - [[Getting Started|getting-started]]
-- [Quickstart (from README)](https://github.com/Industrial-Data-Science-AGH/smart-grid#quickstart-for-development) – dev container setup
+- [Quickstart (from README)](https://github.com/Industrial-Data-Science-AGH/smart-grid#quickstart-for-development) - dev container setup
+- [Handbook (Claude)|_init_Handbook.md]
+- [Starter Guide (Claude)|_init_StarterGuide.md]
 
 ## Resources
 
