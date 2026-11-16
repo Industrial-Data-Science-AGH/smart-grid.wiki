@@ -1,8 +1,4 @@
-# Smart Grid
-
-**[[Home]]**
-
-## Start here
+## Where to begin
 
 - [[Getting Started|getting-started]]
 - [Quickstart (from README)](https://github.com/Industrial-Data-Science-AGH/smart-grid#quickstart-for-development) – dev container setup

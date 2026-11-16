@@ -3,8 +3,8 @@
 ## Structure
 
 - [[Home]] - landing page (analogous to a README)
-- [[_Sidebar]] - appears on every page; our means of navigation (content list)
-- [[_Footer]] - appears on every page
+- [_Sidebar](https://github.com/Industrial-Data-Science-AGH/smart-grid/wiki/_Sidebar/_edit) - appears on every page; our means of navigation (content list)
+- [_Footer](https://github.com/Industrial-Data-Science-AGH/smart-grid/wiki/_Footer/_edit) - appears on every page
 
 ## How the wiki works
 
