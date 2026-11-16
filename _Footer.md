@@ -1,2 +1,1 @@
-aaaaaaa
-## bbbbbbbb
+## [[Home]]  · [Issues](https://github.com/Industrial-Data-Science-AGH/smart-grid/issues) · [Pull requests](https://github.com/Industrial-Data-Science-AGH/smart-grid/pulls)
