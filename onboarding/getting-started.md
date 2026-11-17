@@ -82,7 +82,7 @@ Someone reviews it, and then it gets merged.
 - modify/update the wiki - preffered short reasoning in commit message (note: multiline commit messages are spliced together).
 - start a discussion thread on Discord - in important cases, when the info looks wrong or otherwise off.
 
-**The handbook and the study guide are snapshots.** The [[Handbook (Claude)|_init_Handbook.md]] and the [[Starter Guide (Claude)|_init_StarterGuide.md]] **were written at one moment by Claude (based on manually built context)** and the project moves on. Treat them as primers, not oracles: they get you started and show the reasoning, but they can be wrong or outdated. If something looks off, make an edit or bring it up. They also assume a high level of project maturity at points, like configured MLFlow and complete CI pipelines - take those with a grain of salt.
+**The handbook and the study guide are snapshots.** The [[Handbook (Claude)|init_Handbook.md]] and the [[Starter Guide (Claude)|init_StarterGuide.md]] **were written at one moment by Claude (based on manually built context)** and the project moves on. Treat them as primers, not oracles: they get you started and show the reasoning, but they can be wrong or outdated. If something looks off, make an edit or bring it up. They also assume a high level of project maturity at points, like configured MLFlow and complete CI pipelines - take those with a grain of salt.
 
 If we agree something there is wrong or inaccurate:
 
