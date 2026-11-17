@@ -90,3 +90,8 @@ If we agree something there is wrong or inaccurate:
 2. the decision gets logged here in the wiki, under `docs/`.
 
 These wiki decision notes can be rough: a few lines with the date, what was decided, why, and who was in the discussion. They're our internal working log. The polished, outward-facing decision records live in the code repo (`docs/decisions/`) and go through PR review; a rough note here can be promoted to one when it matters for the code.
+
+Related to the Handbook are:
+
+- [[Paper Notes (Handbook, Claude)|init_Handbook_paper_notes]] - notes about relevant literature.
+- [[Issues Backlog (Handbook, Claude)|init_Handbook_backlog]] - issues proposed by Claude.

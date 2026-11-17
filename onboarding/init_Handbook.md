@@ -62,9 +62,9 @@ The subtle part is that a substation is not one electrical node. Inside it are *
 
 Every line has a **thermal limit**, the current it can carry before overheating. Grid2Op exposes each line's loading as a ratio, conventionally called *rho*:
 
-```latex
+$$
 \rho_\ell = \frac{\text{flow on line } \ell}{\text{thermal limit of line } \ell}
-```
+$$
 
 A line at rho above 1 is overloaded. In RL2Grid, an overload persisting for more than three steps triggers automatic disconnection; the flow then redistributes onto neighbouring lines, which may overload in turn. That chain is a **cascading failure**, and an episode ends when demand can no longer be met or the grid splits into disconnected islands ([RL2Grid](https://arxiv.org/html/2503.23101v2)).
 
@@ -140,9 +140,9 @@ The lesson for us: a "topology agent" is really an agent choosing among a pre-se
 
 ### Must know: the reward
 
-```latex
+$$
 R_t = \alpha\,R_{\text{survive},t} + \beta\,R_{\text{overload},t} + \eta\,R_{\text{cost},t}
-```
+$$
 
 The survival term pays a constant for each step alive. The overload term penalizes flows above limits and disconnected lines. The cost term penalizes redispatch, curtailment, storage use and losses, scaled by the marginal generation cost. Changing these weights changes behaviour, so the study keeps RL2Grid's values fixed across all mixes; otherwise a reward change would be confounded with the mix change.
 
@@ -243,9 +243,9 @@ The last row is the cheapest to test and the easiest to overlook, which is why r
 
 A future mix may simply be *harder* for every agent: more volatile flows, tighter margins. If an agent trained on M0 survives less on M3, that alone does not show poor generalization. The project's central measurement separates the two effects:
 
-```latex
+$$
 \text{Gap}(A \rightarrow B) = \text{Perf}_B(\pi_B) - \text{Perf}_B(\pi_A)
-```
+$$
 
 The policy trained on B, evaluated on B, is the reference. The do-nothing and greedy baselines on B measure how hard B is on its own.
 
@@ -308,9 +308,9 @@ Because every agent sees the same test scenarios, compare agents *scenario by sc
 
 Decide before running the matrix. For a paired comparison, a standard approximation for the number of paired observations needed is:
 
-```latex
+$$
 n \approx \frac{(z_{1-\alpha/2} + z_{1-\beta})^2 \, \sigma_d^2}{\delta^2}
-```
+$$
 
 Here δ is the smallest difference worth detecting and σ_d is the standard deviation of the paired differences, which you estimate from a pilot. With the usual 5% significance and 80% power, the numerator constant is about 7.8. If the pilot gives σ_d = 0.10 survival and you care about δ = 0.05, you need about 31 scenario-and-seed pairs per comparison. A difference of 0.10 needs about 8. This calculation decides how many evaluation scenarios each mix needs and is worth doing in the first pilot.
 
