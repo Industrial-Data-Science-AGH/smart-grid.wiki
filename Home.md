@@ -1,6 +1,6 @@
 # ⚡ Smart Grid RL Agent - wiki
 
-## Structure
+## Special Files
 
 - [[Home]] - landing page (analogous to a README)
 - [_Sidebar](https://github.com/Industrial-Data-Science-AGH/smart-grid/wiki/_Sidebar/_edit) - appears on every page; our means of navigation (content list)
@@ -8,9 +8,9 @@
 
 ## How the wiki works
 
-- The wiki is a simplified (singular branch), standalone repository which is not connected to the main repo in any way.
-- Each page is a Markdown file at the wiki repository’s root.
-- Links between pages - use `[[getting-started]]` or `[[Getting Started Pretty Name|getting-started]]` or `[text](Link-to-Getting-Started)`.
+- The wiki is a simplified (singular branch), standalone repository with its own history. Access follows from the main repo's permissions.
+- Each page is a Markdown file.
+- Links between pages - use `[[getting-started]]` or `[[Getting Started Pretty Name|getting-started]]` or `[text](https://some-package-url)`.
 - Images: commit them into the wiki repository (figures/related-page) and link them relatively.
 - Page names must be unique. Subdirectories are allowed, but the wiki presents a flat list of pages.
 

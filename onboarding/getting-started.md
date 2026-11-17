@@ -2,13 +2,15 @@
 
 ## Prerequisites
 
-You need five things on your machine. Everything else (Python, packages, the RL stack) lives inside the dev container, so you don't install it yourself.
+You need four things on your machine. Everything else (Python, packages, the RL stack) lives inside the dev container, so you don't install it yourself.
 
 - **Git.** To clone the repo and commit. Set your name and email once (`git config --global user.name ...` / `user.email ...`), since the container reuses them.
 - **Docker.** Docker Desktop on Windows and macOS, Docker Engine on Linux. It has to be *running* before you open the project.
 - **VS Code with the Dev Containers extension** (`ms-vscode-remote.remote-containers`). This is what builds the container and connects the editor to it.
 - **WSL, if you're on Windows.** Install Ubuntu through WSL, turn on WSL integration in Docker Desktop, and clone the repo *inside* WSL (`~/...`, not `/mnt/c/...`). File access across that boundary is painfully slow.
-- **uv** comes with the container, so you don't install it. Still worth knowing what it is: it's our package manager. `pyproject.toml` says what we depend on, `uv.lock` pins exact versions, and the two are always committed together.
+  
+  
+**uv** comes with the container, so you don't install it. Still worth knowing what it is: it's our package manager. `pyproject.toml` says what we depend on, `uv.lock` pins exact versions, and the two are always committed together.
 
 Then:
 
@@ -28,7 +30,7 @@ Also: don't name sandbox files after packages (`core.py`, `grid2op.py`, `env.py`
 
 ### Branches
 
-Branches are named after the feature they hold, not after people, unless they are specifically for learning/experimenting. Once ready to work on a feature, change the branch. Transition into core is just the very last step.: `feat/scenario-pack`, `fix/heuristic-reward`, `docs/decision-refactor`. That also means **branches can be shared**: if two of you work on the scenario pack, you both push to `feat/scenario-pack`.
+Branches are named after the feature they hold, not after people, unless they are specifically for learning/experimenting. Once ready to work on a feature, change the branch. Transition into core is just the very last step: `feat/scenario-pack`, `fix/heuristic-reward`, `docs/decision-refactor`. That also means **branches can be shared**: if two of you work on the scenario pack, you both push to `feat/scenario-pack`.
 
 ### The everyday loop
 
@@ -76,13 +78,13 @@ Someone reviews it, and then it gets merged.
 
 - *Permanence.* Things said on Discord or in a meeting disappear. Things written here stay, and the next person can find them.
 - *Context for tools.* You may assemble context of the project by just running tools like Claude Code on the cloned wiki repository.
-  
-**The principle:** During discussion, we would like for everyone to be one the same page and the wiki shall serve us for that purpose. Thus, everyone is highly encouraged to:
 
-- modify/update the wiki - preffered short reasoning in commit message (note: multiline commit messages are spliced together).
+**The principle:** During discussion, we would like for everyone to be on the same page and the wiki shall serve us for that purpose. Thus, everyone is highly encouraged to:
+
+- modify/update the wiki - preferred short reasoning in commit message (note: multiline commit messages are spliced together).
 - start a discussion thread on Discord - in important cases, when the info looks wrong or otherwise off.
 
-**The handbook and the study guide are snapshots.** The [[Handbook (Claude)|init_Handbook]] and the [[Starter Guide (Claude)|init_StarterGuide]] **were written at one moment by Claude (based on manually built context)** and the project moves on. Treat them as primers, not oracles: they get you started and show the reasoning, but they can be wrong or outdated. If something looks off, make an edit or bring it up. They also assume a high level of project maturity at points, like configured MLFlow and complete CI pipelines - take those with a grain of salt.
+**The handbook and the study guide are snapshots.** The [[Handbook (Claude)|init_Handbook]] and the [[Starter Guide (Claude)|init_StarterGuide]] **were written at one moment by Claude (based on manually built context)** and the project moves on. Treat them as primers, not oracles: they get you started and show the reasoning, but they can be wrong or outdated. If something looks off, make an edit or bring it up. They also assume a high level of project maturity at points, like configured MLflow and complete CI pipelines - take those with a grain of salt.
 
 If we agree something there is wrong or inaccurate:
 
