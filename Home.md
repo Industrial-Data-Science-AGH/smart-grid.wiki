@@ -20,3 +20,4 @@
 - The wiki is our primary means for **documentation**. Discord remains as our primary means of **communication**.
 - Update the wiki if you want your writeups, findings, handbooks, experiment reports, resource compilations, etc. to be made available to the rest of the team - to that end you may modify the wiki as you see fit. There are no pull requests, just a simple pull/push workflow.
 - For outward-facing, representative documentation we will use /docs in the main repo instead.
+- For linting [markdownlint](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint) is recommended.
